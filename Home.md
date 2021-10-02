@@ -19,3 +19,4 @@ User: n/a - Added: 10/3/16
 
 
  and explain (under the heading Random Access Memory) why increasing RAM makes a computer run faster AND the difference between 64 and 32 bit data paths.
+3.) Dimm sends 64 bites at a time and Simm sends 32 bites at a time. The more bites you have more storage you have and the faster it runs as while.
