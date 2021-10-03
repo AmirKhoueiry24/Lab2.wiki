@@ -37,3 +37,13 @@ Explain the purpose of IEEE and their focus on ethics under the heading IEEE - E
 4.) IEEE is the world's largest technical professional organization for advancing technology. IEEE and its members inspires a global community through its highly professional and educational activities.
 
 
+
+
+
+
+
+
+
+
+
+
